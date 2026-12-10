@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+*.db
+*.db-shm
+*.db-wal
+backend.log
+frontend.log
+.env
+*.local
